@@ -1,10 +1,47 @@
-import "./App.css";
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Home from "./components/home/home";
-import { useState } from "react";
+
+const THEME_KEY = "theme";
+
+function getInitialDarkMode(): boolean {
+  try {
+    const saved = localStorage.getItem(THEME_KEY);
+    if (saved === "dark") return true;
+    if (saved === "light") return false;
+  } catch {
+    // localStorage can be unavailable (e.g. privacy mode); fall through.
+  }
+  // No saved choice: follow the OS setting, defaulting to dark.
+  return window.matchMedia?.("(prefers-color-scheme: light)").matches ? false : true;
+}
 
 function App() {
-  const [enabled, setEnabled] = useState(true);
+  const [enabled, setEnabledState] = useState(getInitialDarkMode);
+
+  // Follow OS theme changes until the visitor picks a theme themselves.
+  useEffect(() => {
+    const query = window.matchMedia?.("(prefers-color-scheme: dark)");
+    if (!query) return;
+    const onChange = (e: MediaQueryListEvent) => {
+      try {
+        if (localStorage.getItem(THEME_KEY)) return;
+      } catch {
+        // ignore
+      }
+      setEnabledState(e.matches);
+    };
+    query.addEventListener("change", onChange);
+    return () => query.removeEventListener("change", onChange);
+  }, []);
+
+  const setEnabled = (dark: boolean) => {
+    setEnabledState(dark);
+    try {
+      localStorage.setItem(THEME_KEY, dark ? "dark" : "light");
+    } catch {
+      // ignore
+    }
+  };
 
   return (
     <div className={`${enabled ? "dark h-full" : "h-full"}` }>

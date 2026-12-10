@@ -1,12 +1,12 @@
 import React from "react";
-import { TabPanel, Disclosure, DisclosureButton, DisclosurePanel } from "@headlessui/react";
+import { Disclosure, DisclosureButton, DisclosurePanel } from "@headlessui/react";
 import { ChevronUpIcon } from "@heroicons/react/20/solid";
 import Employers from "./employers.json";
 import TechStack from "../techStack/techStack";
 
 export default function Experience() {
   return (
-    <TabPanel className="rounded-xl bg-white dark:bg-slate-700">
+    <section aria-label="Experience" className="rounded-xl bg-white dark:bg-slate-700">
       <ul className="flex flex-col gap-6 p-3">
         {Employers.map((employer, employerIndex) => (
           <li key={employer.id} className="relative rounded-md">
@@ -76,6 +76,6 @@ export default function Experience() {
           </li>
         ))}
       </ul>
-    </TabPanel>
+    </section>
   );
 }

@@ -26,7 +26,7 @@ export default function TechStack({ options }: Props) {
             alt={item.icon}
             width={18}
             height={18}
-            className="shrink-0 rounded-sm"
+            className="shrink-0 rounded-sm object-contain"
           />
           <div className="flex items-baseline gap-1.5">
             <span className="text-xs font-medium text-slate-700 dark:text-slate-200 whitespace-nowrap">

@@ -14,7 +14,7 @@
         "description": "Suite of web-based applications supporting the ad sales division of one of the world's largest entertainment and broadcasting companies.",
         "bullets": [
           "Built an invoice creation and management application for the billing department, streamlining the end-to-end invoicing workflow.",
-          "Developed an audience impression delivery tool enabling ad sales teams to model and forecast how many ad impressions NBC can deliver across different audience segments.",
+          "Developed an audience impression delivery tool enabling ad sales teams to model and forecast ad impression delivery across different audience segments.",
           "Currently building an ad sales order management platform to centralize and manage the full lifecycle of advertising orders."
         ],
         "techStack": [
@@ -56,7 +56,7 @@
     "badge": "Consulting firm",
     "startDate": "2015",
     "endDate": "2023",
-    "description": "Active in all aspects of the software development cycle, and more, including - project management and planning, and interviewing developer candidates. As a consultant, I have been involved in a variety of projects and teams. Below are some of the more long-term projects I have been a core member of while at Kogent Systems.",
+    "description": "Consulting engineer across the full software lifecycle, from planning and project management to architecture, development, and interviewing engineering candidates. Below are highlights from my longest-running client engagements.",
     "engagements": [
       {
         "id": "mmi",
@@ -98,7 +98,7 @@
         "title": "Engineer, Telecommunications CRM (2016-2020)",
         "description": "Web-based telecommunications CRM, managing customers and their accounts, along with a technician portal for on-site maintenance work with offline capabilities.",
         "bullets": [
-          "From project kickoff to completion, architected, designed, and implemented and managed front-end and helped to develop REST APIs.",
+          "From kickoff to completion, architected, designed, implemented, and managed the front end, and helped develop REST APIs.",
           "Designed and implemented an offline HTTP Request manager that allowed for the application to be used without internet connectivity and then once connected re-sync data.",
           "Trained clients' developers in Sencha EXT JS, PHP, and GIT, through presentations, documentation, and paired programming."
         ],
@@ -107,7 +107,7 @@
       {
         "id": "kodriver",
         "title": "Engineer, Mobile Delivery Application (2019)",
-        "description": "Android application for delivery drivers, allowing for the digitizing of processes traditionally requiring large amount of paperwork - including order acceptance, creation, accident reporting, bar code scanning, and delivery route mapping.",
+        "description": "Android application for delivery drivers, digitizing processes that traditionally required large amounts of paperwork - including order acceptance, creation, accident reporting, bar code scanning, and delivery route mapping.",
         "bullets": [
           "Helped to gather requirements, architect, design, and implement all aspects of the front-end and PHP APIs.",
           "Demo'd and worked with clients and users to tailor application to their needs."
